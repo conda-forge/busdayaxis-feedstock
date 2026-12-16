@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.0"
+  version: "0.3.1"
 
 package:
   name: busdayaxis
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/busdayaxis/busdayaxis-${{ version }}.tar.gz
-  sha256: 646a6b94ba146bbbc564cb2ca86b1926f9114cfcf4fbce99ca914e48369771cf
+  sha256: 3878a8ed91a227cd3b99bad5baa57e982d1c37c79e5596e7cd6e8c095166b084
 
 build:
   number: 0
